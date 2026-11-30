@@ -314,7 +314,8 @@
      "https://www.comune.como.it/servizi/Accesso-alla-ZTL-Zona-a-Traffico-Limitato/": "8c72d32f1f51a7db",
      "https://www.comune.como.it/servizi/Bus-turistici-Accesso-alla-ZTL/": "58e6164159e9d72e"
     },
-    "readFingerprintsOf": "2026-10-27T11:00:00Z"
+    "readFingerprintsOf": "2026-10-27T11:00:00Z",
+    "pageChanged": true
    }
   }
  ],

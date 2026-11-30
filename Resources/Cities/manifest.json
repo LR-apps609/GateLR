@@ -1,6 +1,6 @@
 {
- "version": "202611261527",
- "digest": "b36e8e52a905",
+ "version": "202611301705",
+ "digest": "5e0503cb374d",
  "schema": 1,
  "cities": [
   {
@@ -46,7 +46,7 @@
   {
    "id": "como",
    "file": "como.json",
-   "sha256": "99bf0810b1308c8fd512edfd537871b84b41ac15fdce597089a822defd5bf40a"
+   "sha256": "76eb36720a900c9e2fbadfac26512ee2d616adf097907c833a120ec5d1218730"
   },
   {
    "id": "cortona",
