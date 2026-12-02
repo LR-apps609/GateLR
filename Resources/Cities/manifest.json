@@ -1,6 +1,6 @@
 {
- "version": "202611301705",
- "digest": "5e0503cb374d",
+ "version": "202612020008",
+ "digest": "d05c3f08af7c",
  "schema": 1,
  "cities": [
   {
@@ -76,7 +76,7 @@
   {
    "id": "lucca",
    "file": "lucca.json",
-   "sha256": "85d09bf8bd9bae323ba786ad4f7fe1f514f48e8a2af090d0e12ac22b46d6eeea"
+   "sha256": "2708f2938df566c499818301a373b9ce5fb03ed4e6b35f254b659723a4b72042"
   },
   {
    "id": "matera",
@@ -116,7 +116,7 @@
   {
    "id": "parma",
    "file": "parma.json",
-   "sha256": "2960fbbec1ecd920208bd1bd0b27e599b0618e19f3fb18ec0997b0b396632ca6"
+   "sha256": "c958112aa63d56c99707bb16c0793c6b66546a3b6f1fbd1bbde8af2fd144efc0"
   },
   {
    "id": "perugia",
