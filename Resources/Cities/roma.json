@@ -659,7 +659,8 @@
     "readFingerprints": {
      "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/": "15a2e788a23a7fdf"
     },
-    "readFingerprintsOf": "2026-11-07T18:00:00Z"
+    "readFingerprintsOf": "2026-11-07T18:00:00Z",
+    "pageChanged": true
    }
   },
   {
@@ -963,7 +964,8 @@
     "readFingerprints": {
      "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/": "15a2e788a23a7fdf"
     },
-    "readFingerprintsOf": "2026-11-07T18:00:00Z"
+    "readFingerprintsOf": "2026-11-07T18:00:00Z",
+    "pageChanged": true
    }
   },
   {
@@ -1346,7 +1348,8 @@
     "readFingerprints": {
      "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/": "15a2e788a23a7fdf"
     },
-    "readFingerprintsOf": "2026-11-07T18:00:00Z"
+    "readFingerprintsOf": "2026-11-07T18:00:00Z",
+    "pageChanged": true
    }
   },
   {
@@ -1768,7 +1771,8 @@
     "readFingerprints": {
      "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/": "15a2e788a23a7fdf"
     },
-    "readFingerprintsOf": "2026-11-07T18:00:00Z"
+    "readFingerprintsOf": "2026-11-07T18:00:00Z",
+    "pageChanged": true
    }
   },
   {
@@ -2034,7 +2038,8 @@
     "readFingerprints": {
      "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/": "15a2e788a23a7fdf"
     },
-    "readFingerprintsOf": "2026-11-07T18:00:00Z"
+    "readFingerprintsOf": "2026-11-07T18:00:00Z",
+    "pageChanged": true
    }
   },
   {
@@ -2299,7 +2304,8 @@
     "readFingerprints": {
      "https://romamobilita.it/muoversi-a-roma/ztl-in-centro/": "15a2e788a23a7fdf"
     },
-    "readFingerprintsOf": "2026-11-07T18:00:00Z"
+    "readFingerprintsOf": "2026-11-07T18:00:00Z",
+    "pageChanged": true
    }
   }
  ],

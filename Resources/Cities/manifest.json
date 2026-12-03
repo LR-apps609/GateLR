@@ -1,6 +1,6 @@
 {
- "version": "202612020008",
- "digest": "d05c3f08af7c",
+ "version": "202612030515",
+ "digest": "96af2089c4b4",
  "schema": 1,
  "cities": [
   {
@@ -76,7 +76,7 @@
   {
    "id": "lucca",
    "file": "lucca.json",
-   "sha256": "2708f2938df566c499818301a373b9ce5fb03ed4e6b35f254b659723a4b72042"
+   "sha256": "85d09bf8bd9bae323ba786ad4f7fe1f514f48e8a2af090d0e12ac22b46d6eeea"
   },
   {
    "id": "matera",
@@ -116,7 +116,7 @@
   {
    "id": "parma",
    "file": "parma.json",
-   "sha256": "c958112aa63d56c99707bb16c0793c6b66546a3b6f1fbd1bbde8af2fd144efc0"
+   "sha256": "2960fbbec1ecd920208bd1bd0b27e599b0618e19f3fb18ec0997b0b396632ca6"
   },
   {
    "id": "perugia",
@@ -141,7 +141,7 @@
   {
    "id": "roma",
    "file": "roma.json",
-   "sha256": "808249d8a6ddc0dfdddd6894060b29f32724a0beb387fc6275c3c991ff334687"
+   "sha256": "33e0f25c098ff69277fa8f8eae96684d29c1215502bd2366b203fdaaad136193"
   },
   {
    "id": "san-gimignano",
