@@ -1,6 +1,6 @@
 {
- "version": "202612030515",
- "digest": "96af2089c4b4",
+ "version": "202612071713",
+ "digest": "1c473fb46012",
  "schema": 1,
  "cities": [
   {
@@ -136,7 +136,7 @@
   {
    "id": "rimini",
    "file": "rimini.json",
-   "sha256": "fd60a8eb6974465117badd7db58bc6a74d7902562ec9d698047b469a2b2963f4"
+   "sha256": "81e0aa5e1860c71066568527ab122e7ea3fb27f0795c1019202d588e99efdb8a"
   },
   {
    "id": "roma",
