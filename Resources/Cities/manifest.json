@@ -1,6 +1,6 @@
 {
- "version": "202612071713",
- "digest": "1c473fb46012",
+ "version": "202612102113",
+ "digest": "b67ad95301ef",
  "schema": 1,
  "cities": [
   {
@@ -26,7 +26,7 @@
   {
    "id": "bergamo",
    "file": "bergamo.json",
-   "sha256": "703b725b8ca60ac2a20886b221e9b70a1eefafc089116a9b8aed631f7add40d9"
+   "sha256": "cf4c9217c18393bc6d525abc038aaffd36cda8f487800baf9ba098f1ffa419b8"
   },
   {
    "id": "bologna",
