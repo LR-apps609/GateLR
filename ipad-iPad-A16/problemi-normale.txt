@@ -1,0 +1,2 @@
+testD5Presentazione: Failed to determine hittability of "intro2.skip" Button: Activation point invalid and no suggested hit points based on element frame
+testD5Presentazione: Failed to get list of active applications: Accessibility error kAXErrorIPCTimeout from AXUIElementCopyMultipleAttributeValues for 1102
