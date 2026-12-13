@@ -1,0 +1,5 @@
+testD3Viaggio: Failed to get list of active applications: Accessibility error kAXErrorCannotComplete from AXUIElementCopyMultipleAttributeValues for 1102
+testD3Viaggio: Failed to get matching snapshots: Unable to perform work on main run loop, process main thread busy for 30.0s
+testD4Aiuto: Failed to get list of active applications: Accessibility error kAXErrorServerNotFound from AXUIElementCopyMultipleAttributeValues for 1102
+testD4Aiuto: Failed to set appearance mode: Timed out while setting appearance mode to Dark.
+testD5Presentazione: Failed to set appearance mode: Timed out while setting appearance mode to Dark.
