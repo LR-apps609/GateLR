@@ -1,6 +1,6 @@
 # Foto dei dispositivi
 
-Corsa 49808101836 di e607c14e0bb71e2ad98ccb96583ca50a913065a1 (main), 2026-12-16T14:51Z
+Corsa 50010483220 di ae0f5e0966c34a47dcd01c42cb3fe1aedfbfc946 (main), 2026-12-17T09:36Z
 
 - grande-iPhone-17-Pro-Max: iPhone 17 Pro Max iOS 26.2.0 
 - ipad-iPad-A16: iPad (A16) iOS 26.2.0 
