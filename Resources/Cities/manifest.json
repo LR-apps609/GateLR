@@ -1,6 +1,6 @@
 {
- "version": "202612102113",
- "digest": "b67ad95301ef",
+ "version": "202612181143",
+ "digest": "e334a37bfaa2",
  "schema": 1,
  "cities": [
   {
@@ -36,7 +36,7 @@
   {
    "id": "bolzano",
    "file": "bolzano.json",
-   "sha256": "95df714c2bb50f5e6a2a0e154a53be34797a2eb5e2f209bc236328b26c5a6cb2"
+   "sha256": "732c9da1d7a0cd22379b57b7568d762ad537edcc96f7ee93673b9aad0d4f042e"
   },
   {
    "id": "catania",
