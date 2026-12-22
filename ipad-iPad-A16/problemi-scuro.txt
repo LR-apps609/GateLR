@@ -1,1 +1,0 @@
-testD5Presentazione: XCTAssertTrue failed - [scuro] Presentazione: «Salta» fuori dallo schermo o non toccabile (cornice 645,40 65×44, finestra 0,0 820×1180)
