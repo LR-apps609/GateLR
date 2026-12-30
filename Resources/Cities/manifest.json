@@ -1,6 +1,6 @@
 {
- "version": "202612181143",
- "digest": "e334a37bfaa2",
+ "version": "202612301304",
+ "digest": "bc7d948fe24c",
  "schema": 1,
  "cities": [
   {
@@ -86,7 +86,7 @@
   {
    "id": "milano",
    "file": "milano.json",
-   "sha256": "bd984f4fe41c0b5da89a8837b24e0fde112fcbeba55bce015e0e845e06f24f35"
+   "sha256": "28e9d13631858ee4745cba48b0c827c66cf370f1bf439ffad6026593561bed01"
   },
   {
    "id": "modena",
